@@ -454,15 +454,8 @@ margin-bottom: 24px;
   padding: 70px 48px 30px; 
 }
   
-.desk {
-  width: 50%;
-  height: 100%;
-    min-height: 0;
-  object-fit: cover;
 
-  
-}
-.hello {
+.hello, .about {
   position: relative;
   flex: 1;
     min-height: 0;
@@ -471,7 +464,7 @@ margin-bottom: 24px;
 
 
   
-.hello img {
+.hello, .desk img {
   position: absolute;
   top: 0;
   right: 0;
