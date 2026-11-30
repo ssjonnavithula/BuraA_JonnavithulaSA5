@@ -137,7 +137,7 @@ button,
 }
 
 .desk {
-  background: url("desk.jpg") center / cover no-repeat;
+  background: url("desk.jpg");
 }
 
 .featured,
